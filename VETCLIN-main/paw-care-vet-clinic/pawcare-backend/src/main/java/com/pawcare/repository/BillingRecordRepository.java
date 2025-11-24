@@ -1,0 +1,11 @@
+package com.pawcare.repository;
+
+import com.pawcare.entity.BillingRecord;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface BillingRecordRepository extends JpaRepository<BillingRecord, Long> {
+    List<BillingRecord> findByPetId(Long petId);
+}
+
